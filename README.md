@@ -111,3 +111,44 @@ int main(void)
 ## Result :
 Interfacing a digital Input (Pushbutton ) with ARM microcontroller based IOT development is executed and the results are verified.
 
+
+
+
+
+
+
+
+
+
+
+
+...
+
+
+.
+
+.
+.
+.
+...
+
+.
+.
+
+
+
+.
+
+.
+.
+.
+
+.
+..
+
+.
+.
+.
+.
+.
+
